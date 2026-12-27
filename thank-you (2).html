@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>تم تسجيل بياناتك — أعالي المقطم</title>
+<meta name="robots" content="noindex,follow">
+<meta name="theme-color" content="#0b0f2b">
+<link rel="canonical" href="https://hossam-abdelrahman.github.io/aali/thank-you.html">
+<link rel="icon" href="assets/icon-512.png" sizes="512x512" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<script>
+  var META_PIXEL_ID = "REPLACE_WITH_META_PIXEL_ID";
+  (function(){
+    if(!/^\d{8,20}$/.test(META_PIXEL_ID)) return;
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', META_PIXEL_ID);
+    fbq('track', 'PageView');
+    try{
+      if(sessionStorage.getItem('aali_lead') !== '1'){
+        fbq('track', 'Lead', {content_name: 'aali-landing'});
+        sessionStorage.setItem('aali_lead', '1');
+      }
+    }catch(err){ fbq('track', 'Lead', {content_name: 'aali-landing'}); }
+  })();
+</script>
+<style>
+  :root{--navy:#0b0f2b;--paper:#f6f4ef;--ink:#0f1226;--muted:#5b6070}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font-size:16px;line-height:1.7;
+    font-family:"SF Arabic","Geeza Pro",-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Kufi Arabic","Noto Sans Arabic",Tahoma,Arial,sans-serif}
+  .top{background:var(--navy);padding:10px 0}
+  .wrap{width:min(620px,100% - 32px);margin-inline:auto}
+  .top img{width:96px}
+  main{padding:34px 0 44px}
+  .card{background:#fff;border:1px solid #e4e0d6;border-radius:16px;padding:22px;box-shadow:0 16px 40px -26px rgba(4,8,30,.5)}
+  .ok{width:54px;height:54px;border-radius:50%;background:rgba(201,169,97,.16);color:#8a6d2a;display:grid;place-items:center;font-size:1.6rem;margin-bottom:12px}
+  h1{font-size:1.35rem;margin:0 0 8px;line-height:1.4}
+  p{color:var(--muted);margin:0 0 10px;font-size:.94rem}
+  ol{margin:14px 0 0;padding-inline-start:20px;font-size:.94rem}
+  ol li{margin-bottom:9px}
+  ol b{color:var(--ink)}
+  .btn{display:flex;align-items:center;justify-content:center;height:50px;border-radius:12px;text-decoration:none;
+    background:linear-gradient(180deg,#d9bb77,#b8934a);color:#20180a;font-weight:800;margin-top:18px}
+  footer{text-align:center;font-size:.75rem;color:#7b8095;padding:0 0 30px}
+  footer a{color:#5b6070}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><a href="./"><img src="assets/logo.png" width="320" height="243" alt="أعالي"></a></div></header>
+<main>
+  <div class="wrap">
+    <div class="card">
+      <div class="ok">✓</div>
+      <h1>تم تسجيل بياناتك</h1>
+      <p>وصلتنا بياناتك لمشروع <b>أعالي — الهضبة العليا، المقطم</b>. هنتواصل معاك في أقرب وقت نحدد معاك ميعاد زيارة المشروع.</p>
+      <ol>
+        <li><b>بنتواصل معاك</b> نأكد البيانات ونسأل على احتياجك.</li>
+        <li><b>بنحدد ميعاد زيارة</b> للمشروع تشوف الموقع والوحدات.</li>
+        <li><b>بنعرض عليك</b> المساحات والأسعار وخطة السداد المناسبة ليك.</li>
+      </ol>
+      <a class="btn" href="./">رجوع للصفحة الرئيسية</a>
+    </div>
+  </div>
+</main>
+<footer>
+  تطوير: شركة النصر للإسكان والتعمير · <a href="privacy.html">سياسة الخصوصية</a>
+</footer>
+</body>
+</html>
